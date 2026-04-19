@@ -1,0 +1,7 @@
+@media screen {
+    max-width: 600px;{
+            column-width: 100%;
+            flex-direction:column;
+            display:flex;
+    }
+}
